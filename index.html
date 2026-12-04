@@ -60,6 +60,8 @@
   body.docsify-this-look { background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%) fixed; }
   @media (prefers-color-scheme: dark) { body.docsify-this-look { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%) fixed; } }
   .title-docsify { color: #16a34a; }
+  /* dark mode: the Docsify logo's own green, as in the seedling (8.6:1 here; in light mode it would be only 2:1, so light keeps #16a34a) */
+  @media (prefers-color-scheme: dark) { .title-docsify { color: #2ece53; } }
   /* "Site Starter" in the soft grey of Docsify-This's "Instantly Turn Markdown Files…" line (its #202124 or #e2e8f0
      at 80% opacity, as solid colours here) */
   .title-name { color: #4b4c4f; }
