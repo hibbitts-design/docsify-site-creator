@@ -1,8 +1,8 @@
-# Docsify Site Creator
+# Docsify Site Starter
 
-**Docsify Site Creator** is a free web app that gets you started on a guide, textbook or course as portable Markdown files. Answer a few questions, see the result take shape in a live preview, then download a zip that's ready to fill in and publish on GitHub, Codeberg or elsewhere.
+**Docsify Site Starter** is a free web app that gets you started on a guide, textbook or course as portable Markdown files. Answer a few questions, see the result take shape in a live preview, then download a zip that's ready to fill in and publish on GitHub, Codeberg or elsewhere.
 
-**Try it:** [docsify-site-creator.hibbittsdesign.org](https://docsify-site-creator.hibbittsdesign.org/)
+**Try it:** [docsify-site-starter.hibbittsdesign.org](https://docsify-site-starter.hibbittsdesign.org/)
 
 ## What You Get
 

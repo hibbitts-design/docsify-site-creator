@@ -4,21 +4,21 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Answer a few questions and get the start of a guide, textbook or course as portable Markdown files – ready to fill in and publish on GitHub, Codeberg or elsewhere.">
-<!-- the preview shown when a link to the Site Creator is shared (Mastodon, LinkedIn, Bluesky and others);
+<!-- the preview shown when a link to the Site Starter is shared (Mastodon, LinkedIn, Bluesky and others);
      after changing og-image.png, raise ?v= so services that stored the old image fetch the new one -->
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://docsify-site-creator.hibbittsdesign.org/">
-<meta property="og:title" content="Docsify Site Creator">
+<meta property="og:url" content="https://docsify-site-starter.hibbittsdesign.org/">
+<meta property="og:title" content="Docsify Site Starter">
 <meta property="og:description" content="Answer a few questions and get the start of a guide, textbook or course as portable Markdown files – ready to fill in and publish on GitHub, Codeberg or elsewhere.">
-<meta property="og:image" content="https://docsify-site-creator.hibbittsdesign.org/assets/og-image.png?v=3">
+<meta property="og:image" content="https://docsify-site-starter.hibbittsdesign.org/assets/og-image.png?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Docsify Site Creator: its form on the left, and a live preview of a guide called Open Education Essentials, with its blue cover, on the right">
+<meta property="og:image:alt" content="The Docsify Site Starter: its form on the left, and a live preview of a guide called Open Education Essentials, with its blue cover, on the right">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Docsify Site Creator">
+<meta name="twitter:title" content="Docsify Site Starter">
 <meta name="twitter:description" content="Answer a few questions and get the start of a guide, textbook or course as portable Markdown files – ready to fill in and publish on GitHub, Codeberg or elsewhere.">
-<meta name="twitter:image" content="https://docsify-site-creator.hibbittsdesign.org/assets/og-image.png?v=3">
-<title>Docsify Site Creator – for Docsify-This and the Docsify Starter Kits</title>
+<meta name="twitter:image" content="https://docsify-site-starter.hibbittsdesign.org/assets/og-image.png?v=3">
+<title>Docsify Site Starter – a new guide or course site from a few answers</title>
 <!-- the Docsify and Grav Site Tools mark, the same on every tool (each page keeps its own icon by its title) -->
 <!-- Favicon: a new page with a plus, filled with the Docsify logo green and outlined in its dark navy, with a small square-cornered white highlight, like the Docsify face's round one -->
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='4 2.5 16 19' stroke='%230e1320' stroke-width='1' stroke-linecap='round' stroke-linejoin='round'><path d='M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z' fill='%232ece53'/><path d='M6.6 7.2V4.6H8.8' fill='none' stroke='%23fff' stroke-width='0.8' stroke-linejoin='miter'/><circle cx='6.6' cy='8.8' r='0.4' fill='%23fff' stroke='none'/><path d='M14 3v4a1 1 0 0 0 1 1h4' fill='none'/><path d='M12 11v6M9 14h6' fill='none' stroke-width='1.8'/></svg>">
@@ -60,13 +60,13 @@
   body.docsify-this-look { background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%) fixed; }
   @media (prefers-color-scheme: dark) { body.docsify-this-look { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%) fixed; } }
   .title-docsify { color: #16a34a; }
-  /* "Site Creator" in the soft grey of Docsify-This's "Instantly Turn Markdown Files…" line (its #202124 or #e2e8f0
+  /* "Site Starter" in the soft grey of Docsify-This's "Instantly Turn Markdown Files…" line (its #202124 or #e2e8f0
      at 80% opacity, as solid colours here) */
   .title-name { color: #4b4c4f; }
   @media (prefers-color-scheme: dark) { .title-name { color: #b8bfca; } }
   /* as Docsify-This's version, kept on one line. In light mode the Download button's darker green, so the small text
      meets WCAG AA contrast (4.5:1); dark mode keeps Docsify-This's green, which already does */
-  /* a small green pill, like the version pills on the other tool pages (the green of the Site Creator card on the tools page) */
+  /* a small green pill, like the version pills on the other tool pages (the green of the Site Starter card on the tools page) */
   .version-tag { display: inline-block; font-size: 11px; line-height: 1.3; font-weight: 600; padding: 3px 7px; border-radius: 999px;
     background: #dcfce7; color: #15803d; margin-left: 4px; vertical-align: middle; white-space: nowrap; letter-spacing: 0.02em; }
   @media (prefers-color-scheme: dark) { .version-tag { background: #14532d; color: #4ade80; } }
@@ -81,7 +81,7 @@
   form legend { font-size: 18px; font-weight: 600; margin-bottom: 0.6rem; }
   /* step numbers ("1.", "2." …) count only the fieldsets shown, so they stay in order for courses and guides */
   #course-form { counter-reset: step; }
-  /* "Use the example" under a field (the preview card, custom CSS): a small link-style button, in the Site Creator's green */
+  /* "Use the example" under a field (the preview card, custom CSS): a small link-style button, in the Site Starter's green */
   .use-example { margin-top: 0.5rem; padding: 0; border: 0; background: none; cursor: pointer; font-size: 16px; font-weight: 600; color: #166534;
     text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); }
   .use-example:hover, .use-example:focus-visible { text-decoration-color: currentColor; }
@@ -297,7 +297,7 @@
         <!-- the favicon: a green page with a plus, in the Docsify logo's colours (also on its card on the tools page) -->
         <svg aria-hidden="true" viewBox="4 2.5 16 19" class="shrink-0 mt-0.5" style="height:44px; width:auto;" stroke="#0e1320" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z" fill="#2ece53"/><path d="M6.6 7.2V4.6H8.8" fill="none" stroke="#fff" stroke-width="0.8" stroke-linejoin="miter"/><circle cx="6.6" cy="8.8" r="0.4" fill="#fff" stroke="none"/><path d="M14 3v4a1 1 0 0 0 1 1h4" fill="none"/><path d="M12 11v6M9 14h6" fill="none" stroke-width="1.8"/></svg>
         <div>
-          <h1 class="text-2xl font-bold tracking-tight"><span class="title-docsify">Docsify</span> <span class="title-name">Site Creator</span> <span class="version-tag">v0.9.0 Beta</span></h1>
+          <h1 class="text-2xl font-bold tracking-tight"><span class="title-docsify">Docsify</span> <span class="title-name">Site Starter</span> <span class="version-tag">v0.9.0 Beta</span></h1>
           <div class="header-description text-[17px] text-stone-600 dark:text-stone-300 mt-0.5">Answer a few questions and get the start of a guide, textbook or course as portable Markdown files – ready to fill in and publish on GitHub, Codeberg or elsewhere.</div>
         </div>
       </div>
@@ -626,7 +626,7 @@ Putting It into Practice
   <!-- the download -->
   <div class="max-w-[68ch] mx-auto bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 rounded-2xl p-6 mb-4 shadow-[0_2px_8px_rgba(0,0,0,0.04),0_4px_16px_rgba(0,0,0,0.03)]" id="download-card">
     <h2 class="text-[19px] font-semibold mb-1">Looks right? Download it</h2>
-    <p class="text-[15px] text-stone-500 dark:text-stone-400 mb-4">Choose where it's going – not sure? Start with Docsify-This; your pages can move to a Starter Kit later. Either way, it's a starting point: every page is a Markdown file you keep building on, in any editor.</p>
+    <p class="text-[15px] text-stone-500 dark:text-stone-400 mb-4">Choose where it's going – not sure? Start with Docsify-This; your pages can move to a Starter Kit later. Either way, every page is a Markdown file you keep building on, in any editor.</p>
     <!-- the same cards as "What you're making": each is a radio button underneath, hidden visually -->
     <div class="kind-cards mb-4" role="radiogroup" aria-label="Where it's going">
       <label class="kind-card">
@@ -683,15 +683,15 @@ Putting It into Practice
   </div>
   <!-- while in beta: an easy way to say what was unclear (the contact page needs no account) -->
   <p class="text-[16px] text-stone-600 dark:text-stone-300 text-center mt-2 mb-4 max-w-[60ch] mx-auto">
-    Site Creator is in beta – <a href="https://hibbittsdesign.org/contact.html" class="underline underline-offset-2">tell me what could be clearer</a>.
+    Site Starter is in beta – <a href="https://hibbittsdesign.org/contact.html" class="underline underline-offset-2">tell me what could be clearer</a>.
   </p>
   <div class="text-[15px] text-stone-500 dark:text-stone-400 text-center mt-4 max-w-[60ch] mx-auto">
     Built by Paul Hibbitts and Claude Code ·
-    Works with <a href="https://docsify-this.net/" class="underline underline-offset-2">Docsify-This</a> and the Docsify
+    Sets up sites for <a href="https://docsify-this.net/" class="underline underline-offset-2">Docsify-This</a> and the Docsify
     <a href="https://github.com/hibbitts-design/docsify-open-publishing-starter-kit" class="underline underline-offset-2">Open Publishing</a> and
     <a href="https://github.com/hibbitts-design/docsify-open-course-starter-kit" class="underline underline-offset-2">Open Course</a> Starter Kits,
     built on <a href="https://docsify.js.org/" class="underline underline-offset-2">Docsify</a> ·
-    <a href="https://github.com/hibbitts-design/docsify-site-creator" class="underline underline-offset-2">Site Creator on GitHub</a> – free and open source (MIT) ·
+    <a href="https://github.com/hibbitts-design/docsify-site-starter" class="underline underline-offset-2">Site Starter on GitHub</a> – free and open source (MIT) ·
     Everything is made in your browser – nothing you add is uploaded.
   </div>
 </main>
@@ -1479,9 +1479,9 @@ function kitCustomCSS(course) {
 
 // ---- the preview ----
 // The Open Course Starter Kit's own index.html runs in a frame. Its CSS, fonts and plugins load from the kit on
-// jsDelivr; its .md pages come from Site Creator. Nothing is uploaded.
+// jsDelivr; its .md pages come from Site Starter. Nothing is uploaded.
 
-// What Site Creator needs to know about each Starter Kit. version, address and page are filled in once loaded.
+// What Site Starter needs to know about each Starter Kit. version, address and page are filled in once loaded.
 var kits = {
   course: {
     label: 'Open Course Starter Kit',
@@ -1580,7 +1580,7 @@ function pagesForPreview() {
 }
 
 // ---- dark mode ----
-// The kits come with Docsify's dark stylesheet (Core Dark) commented out. Site Creator switches it on, so courses and
+// The kits come with Docsify's dark stylesheet (Core Dark) commented out. Site Starter switches it on, so courses and
 // guides turn dark on readers' devices set to dark – as Docsify-This does with dark-mode=auto.
 function switchOnDarkMode(html) {
   return html.replace(/<!--\s*(<link[^>]*core-dark\.min\.css[^>]*>)\s*-->/, '$1');
@@ -1668,7 +1668,7 @@ function steadyPlaceInPreview() {
 }
 
 // Runs inside the framed page: Docsify scrolls to a heading or glossary entry with scrollIntoView, which would also
-// scroll Site Creator's own page around the frame, so scrolling stays inside the frame.
+// scroll Site Starter's own page around the frame, so scrolling stays inside the frame.
 // Docsify also keeps the sidebar's current link in view with { block: 'nearest' } as the reader scrolls: that only
 // scrolls the sidebar's own box, never the page (otherwise, at phone width, scrolling up would snap back down).
 function scrollInsideFrame() {
@@ -1728,7 +1728,7 @@ function makeFramedPage() {
     '; window.$docsify.name = ' + asScriptValue(course.title) +
     '; window.$docsify.nameLink = "#/";' +
     // links to other sites open in a new tab, even in the Embedded view (where the kit opens them in the whole
-    // window, which here would replace Site Creator itself)
+    // window, which here would replace Site Starter itself)
     ' window.$docsify.externalLinkTarget = "_blank";' +
     // Embedly finds its cards by itself on a real site, but not in this blob: preview, so after each page the
     // preview asks it to draw them (trying again for a few seconds while Embedly's script loads), light or dark as the
@@ -2292,7 +2292,7 @@ function makeReadme(course, pages) {
   var link = docsifyThisLink(course, pages, basePath);
   var readme = '# ' + course.title + '\n\n' +
     (course.kind === 'guide' ? 'A guide' : 'A course site') +
-    ' made with [Docsify Site Creator](https://docsify-site-creator.hibbittsdesign.org/), shown by [Docsify-This](https://docsify-this.net).\n\n' +
+    ' made with [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/), shown by [Docsify-This](https://docsify-this.net).\n\n' +
     '## View it\n\n' +
     '1. Make sure this repository is public.\n' +
     '2. Open the ' + course.kind + ' with Docsify-This: [' + course.title + '](' + link + ')\n' +
@@ -2389,7 +2389,7 @@ function editSection(course, folder) {
   // "generative AI" as in the Course Welcome page's policy)
   text += 'Drafting with help from a generative AI tool? Markdown is the plain text these tools already use, so a draft drops straight in and stays easy to edit by hand. Ask it to reply in Markdown, then assess and modify as required before adding it to the page\'s `.md` file.\n\n';
   text += addingLaterNote(course) + '\n';
-  // when no topics were given: where a week's topic goes, the same places Site Creator puts it
+  // when no topics were given: where a week's topic goes, the same places Site Starter puts it
   if (course.kind === 'course' && !course.topics.some(Boolean)) {
     text += 'To show a ' + course.unit.toLowerCase() + '\'s topic, make it the heading in its file, such as `# Introduction`' +
       (course.pages.indexOf('schedule') !== -1 ? ', and add it to its row in `schedule.md`' : '') + '.\n\n';
@@ -2468,7 +2468,7 @@ function editSection(course, folder) {
 // For the Starter Kit download: how to publish and edit the guide or course, put above the kit's own README
 function kitReadmeTop(course) {
   return '# ' + course.title + '\n\n' +
-    (course.kind === 'guide' ? 'A guide' : 'A course site') + ' made with [Docsify Site Creator](https://docsify-site-creator.hibbittsdesign.org/) ' +
+    (course.kind === 'guide' ? 'A guide' : 'A course site') + ' made with [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) ' +
     'from the Docsify ' + currentKit().label + ', whose own README follows below.\n\n' +
     '## Publish it\n\n' + kitPublishSteps(course) + '\n' +
     editSection(course, 'docs/') + '\n---\n\n';
@@ -2602,7 +2602,7 @@ function buildKitZip(zip) {
         return fetchFile(kitRoot + path, true).then(function (css) {
           var added = kitCustomCSS(course);
           if (added) {
-            css = css.trimEnd() + '\n\n/* Added by Docsify Site Creator */\n' + added;
+            css = css.trimEnd() + '\n\n/* Added by Docsify Site Starter */\n' + added;
           }
           zip.file(path, css);
         });
@@ -3005,7 +3005,7 @@ function loadAnswers() {
   }
 }
 
-// a site setup link opened in a tab that already shows Site Creator only changes the part after the #, which doesn't
+// a site setup link opened in a tab that already shows Site Starter only changes the part after the #, which doesn't
 // reload the page – so it reloads here, and loadAnswers fills in the link's answers as usual. Answers always have an
 // "=", unlike the page's own jump links (such as #course-form), which just scroll as usual
 window.addEventListener('hashchange', function () {
@@ -3392,7 +3392,7 @@ update();
 <!-- Google Analytics (GA4, the same property as hibbittsdesign.org): counts visits to this page only, on the live site.
      It sends page visits, not anything typed in the form, and isn't added to the preview or the downloads. -->
 <script>
-  if (location.hostname === 'docsify-site-creator.hibbittsdesign.org') {
+  if (location.hostname === 'docsify-site-starter.hibbittsdesign.org') {
     var gaScript = document.createElement('script');
     gaScript.async = true;
     gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-5BW4N72FHR';
